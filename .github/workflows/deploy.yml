@@ -5,6 +5,12 @@ on:
     branches:
       - main
 
+# Run deploys one at a time, in order. Runs queue up behind the active one and
+# are never cancelled while in progress.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
 jobs:
   build_and_deploy:
     runs-on: ubuntu-latest
