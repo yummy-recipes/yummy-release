@@ -6,11 +6,11 @@ export default defineConfig({
   repoUrl: "https://github.com/yummy-recipes/yummy-release",
   checks: {
     frequency: 10,
-    locations: ["eu-west-1"],
+    locations: ["eu-central-1"],
     tags: ["production"],
     checkMatch: "__checks__/**/*.check.ts",
   },
   cli: {
-    runLocation: "eu-west-1",
+    runLocation: "eu-central-1",
   },
 });
